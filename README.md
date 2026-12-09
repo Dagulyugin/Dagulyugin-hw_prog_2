@@ -1,1 +1,1 @@
-# Dagulyugin-hw_prog_2
+# Dagulyugin-hw_prog_2"строка от A" 
